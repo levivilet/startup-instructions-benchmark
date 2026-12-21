@@ -2,10 +2,10 @@
   {
     "id": "lvce",
     "name": "LVCE Editor",
-    "version": "v0.129.24",
-    "archive": "lvce-v0.129.24_arm64.deb",
-    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.129.24/lvce-v0.129.24_arm64.deb",
-    "sha256": "5c67fff5bc5bac5fafd47fc26fcc6c6bdd5cfce6a0f7bf6aa0c21e2f6b0a3a86",
+    "version": "v0.130.8",
+    "archive": "lvce-v0.130.8_arm64.deb",
+    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.130.8/lvce-v0.130.8_arm64.deb",
+    "sha256": "8894c88ab3ada9afe5c5e9dc26705dafae392542e18e180df37c8be97b635f7b",
     "binary": "usr/lib/lvce/lvce"
   },
   {
